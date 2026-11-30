@@ -34,9 +34,14 @@ Notebooks will be added as each stage is completed.
 
 ## Current Progress
 
-The augmentation demonstration is available. It includes paired flips and
-rotations, mask checks, and visual alignment examples. No model is trained
-in this notebook.
+- Data preparation and shared splits are complete (01).
+- The augmentation demonstration is available. It includes paired flips and
+  rotations, mask checks, and visual alignment examples (02).
+- The baseline U-Net without augmentation is trained (03). The final version
+  is Baseline V2; its results are in results/baseline_v2_complete_results.zip.
+- The U-Net with augmentation is trained (04). It uses the same settings as
+  Baseline V2. Its validation IoU was 0.584 vs 0.603 for Baseline V2 (20 epochs
+  each); results are in results/augmented_unet_complete_results.zip.
 
 ## How to Run
 
