@@ -26,11 +26,9 @@ The full dataset is accessed through Kaggle and is not uploaded here.
 
 1. 01_data_preparation.ipynb
 2. 02_data_augmentation.ipynb
-3. 03_baseline_unet.ipynb
+3. 03_baseline_U_net.ipynb
 4. 04_augmented_unet.ipynb
 5. 05_evaluation.ipynb
-
-Notebooks will be added as each stage is completed.
 
 ## Current Progress
 
@@ -42,6 +40,18 @@ Notebooks will be added as each stage is completed.
 - The U-Net with augmentation is trained (04). It uses the same settings as
   Baseline V2. Its validation IoU was 0.584 vs 0.603 for Baseline V2 (20 epochs
   each); results are in results/augmented_unet_complete_results.zip.
+- Both models are evaluated on the test set (05). Augmentation lowered test IoU
+  from 0.601 to 0.583 at threshold 0.5. Details are in
+  results/evaluation/evaluation_summary.md.
+
+## Model Results
+
+The trained model results for Baseline U-Net V2 and the Augmented U-Net are
+stored in Google Drive:
+
+https://drive.google.com/drive/folders/1OfMg0HMvjvhBxgZA2P3AE9uZBEpY_EnS?usp=sharing
+
+See results/MODEL_RESULTS.md for a summary of both models and their test results.
 
 ## How to Run
 
@@ -63,5 +73,6 @@ Notebooks will be added as each stage is completed.
 
 - notebooks/: implementation notebooks.
 - data/: dataset instructions and shared split lists.
-- results/: selected figures and evaluation results.
+- results/: training and evaluation results, and MODEL_RESULTS.md with the
+  Google Drive link to the model results.
 - report/: final research paper.
