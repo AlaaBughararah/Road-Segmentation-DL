@@ -32,6 +32,7 @@ by 1.68 points at the tuned threshold.
 ## Files in This Repository
 
 - `baseline_v2_complete_results.zip`: Baseline V2 training curves, history, threshold tuning, and summary.
+- [Baseline_V2_Test_Results.zip](Baseline_V2_Test_Results.zip) contains Baseline V2 test metrics, a confusion matrix, segmentation examples, and error analysis.
 - `augmented_unet_complete_results.zip`: Augmented U-Net training curves, history, threshold tuning, and comparison with the baseline.
 - `evaluation/`: test-set evaluation, including metrics, confusion matrices, per-image IoU, and error analysis. See `evaluation/evaluation_summary.md`.
 - `evaluation_results.zip`: a zipped copy of `evaluation/`.
